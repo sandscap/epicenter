@@ -13,7 +13,7 @@
 	},
 	"devDependencies": {
 		"@standard-schema/spec": "^1.0.0-beta.3",
-		"svelte": "5.14.4",
+		"svelte": "5.51.5",
 		"@types/node": "^22.15.32",
 		"typescript": "^5.8.3"
 	}
